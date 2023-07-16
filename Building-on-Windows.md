@@ -71,8 +71,9 @@ The resultant static library can be found in `%CODE_HOME%\lz4-1.9.2\visual\VS201
 ### Build ZLib
 ```
 cd %CODE_HOME%
-wget http://zlib.net/zlib1211.zip
-unzip zlib1211.zip
+wget https://zlib.net/fossils/zlib-1.2.11.tar.gz
+gzip -d zlib-1.2.11.tar.gz
+tar -xvf zlib-1.2.11.tar
 cd zlib-1.2.11\contrib\vstudio\vc14
 devenv zlibvc.sln /upgrade
 ```
